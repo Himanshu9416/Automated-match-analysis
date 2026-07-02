@@ -1,0 +1,18 @@
+# large files
+*.pt
+*.avi
+*.mp4
+runs/
+output_videos/
+stubs/
+input_videos/
+
+# python cache
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# jupyter
+.ipynb_checkpoints/
+
